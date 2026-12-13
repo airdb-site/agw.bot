@@ -297,3 +297,12 @@ a:focus-visible { outline: 2px solid var(--color-acc); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) {
   .ticker__track, .dot { animation: none; }
 }
+
+main h1 + p { text-wrap: pretty; }
+main h2 { text-wrap: balance; }
+@media (hover: hover) {
+  main a[href^="mailto:"]:hover { text-decoration: underline; text-underline-offset: .25em; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  main > section:not(:first-child) { content-visibility: auto; contain-intrinsic-size: auto 540px; }
+}
