@@ -1,9 +1,9 @@
 ---
 const stats = [
-  { n: '240+', l: '部署单元 / UNITS' },
-  { n: '1.2M km', l: '累计任务里程 / MILEAGE' },
-  { n: '128', l: 'OTA 迭代 / RELEASES' },
-  { n: '99.97%', l: '集群可用率 / UPTIME' },
+  { n: '01', l: '园区巡检 / PATROL' },
+  { n: '02', l: '农业作业 / HARVEST' },
+  { n: '03', l: '仓储物流 / LOGISTICS' },
+  { n: '04', l: '产线协同 / ASSEMBLY' },
 ];
 ---
 
@@ -18,7 +18,7 @@ const stats = [
         AGENTS GROW WELL · CONCEPT PREVIEW
       </p>
 
-      <p class="mt-4 text-sm text-mut">方案展示：产品参数、部署统计与案例效果尚待核实，不代表已交付能力或已验证业绩。</p>
+      <p class="mt-4 text-sm text-mut">概念方案 · 参数与效果待验证，场景仅作示意。</p>
 
       <h1 class="disp mt-6 leading-none" style="font-size: clamp(4.5rem, 13vw, 9rem);">
         AGW
@@ -31,13 +31,12 @@ const stats = [
       </p>
 
       <p class="mt-6 max-w-lg text-mut">
-        从园区巡检到农田作业，AGW
-        的每一台机器都在任务中学习——数据回流、云端训练、整队升级。一台学会的，整个集群都会。
+        探索机器人如何分配任务、回传现场数据和协同作业。从四个场景了解拟议方案与需要验证的指标。
       </p>
 
       <div class="mt-10 flex flex-wrap gap-4">
-        <a href="#visit" class="btn btn--solid">
-          预约线下展厅 <span class="arr">→</span>
+        <a href="#scenarios" class="btn btn--solid">
+          查看场景方案 <span class="arr">→</span>
         </a>
         <a href="#fleet" class="btn">查看产品矩阵</a>
       </div>
@@ -184,7 +183,7 @@ const stats = [
             <div class="font-mono text-2xl font-medium text-acc md:text-3xl">
               {s.n}
             </div>
-            <div class="tag mt-1">{s.l} · 待核实</div>
+            <div class="tag mt-1">{s.l}</div>
           </div>
         ))
       }
